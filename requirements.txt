@@ -1,0 +1,2 @@
+# Native binaries: realesrgan-ncnn-vulkan.exe
+# No external python library requirements beyond tkinter (standard lib)
