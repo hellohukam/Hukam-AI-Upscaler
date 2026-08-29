@@ -36,3 +36,5 @@ _frames_*
 *.tmp*
 .DS_Store
 Thumbs.db
+releases/
+
