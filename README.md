@@ -1,66 +1,67 @@
-﻿# ⚡ Hukam AI Upscaler Pro
+# ⚡ Hukam AI Upscaler Pro
 
-> **High-Performance AI Image & Video Upscaler for Windows**  
-> Powered by **Real-ESRGAN Vulkan NCNN** with hardware acceleration, batch queuing, and crash-resilient resume support.
+> **High-Performance AI Image & Video Upscaler for Windows (64-bit)**  
+> Powered by **Real-ESRGAN Vulkan NCNN** with hardware acceleration, batch queuing, and crash-resilient resume support.  
+> **100% Standalone Executable — No Python, CUDA, or separate model downloads required!**
 
-[![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue.svg)](https://github.com)
-[![Engine](https://img.shields.io/badge/Engine-Real--ESRGAN%20Vulkan-orange.svg)](https://github.com)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-blue.svg?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/hellohukam/hukam-ai-upscaler)
+[![Engine](https://img.shields.io/badge/Engine-Real--ESRGAN%20Vulkan-orange.svg?style=for-the-badge)](https://github.com/hellohukam/hukam-ai-upscaler)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-success.svg?style=for-the-badge)](https://github.com/hellohukam/hukam-ai-upscaler/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
+
+---
+
+## ⬇️ Download Standalone Executable
+
+| Package | Type | Size | Download Link |
+| :--- | :--- | :--- | :--- |
+| **⚡ HukamUpscaler.exe** | **Standalone Portable (.exe)** | ~55 MB | [**📥 Direct Download (v1.0.0)**](https://github.com/hellohukam/hukam-ai-upscaler/releases/download/v1.0.0/HukamUpscaler.exe) |
+| **📦 HukamUpscaler x64** | Windows 64-bit Executable | ~55 MB | [**📥 Alternative Mirror**](https://github.com/hellohukam/hukam-ai-upscaler/releases/download/v1.0.0/HukamUpscaler-v1.0.0-windows-x64.exe) |
+| **📁 Repository Binary** | Direct Git Tree File | ~55 MB | [**📥 releases/HukamUpscaler.exe**](https://github.com/hellohukam/hukam-ai-upscaler/raw/main/releases/HukamUpscaler.exe) |
+
+> [!TIP]
+> **Zero Setup / No Model Downloads Required!**  
+> All neural network weights (`realesrgan-x4plus`, `realesrgan-x4plus-anime`, `realesr-animevideov3`) and Vulkan C++ runtime libraries are **pre-bundled directly inside `HukamUpscaler.exe`**. Just download and double-click to launch!
 
 ---
 
 ## 🌟 Key Features
 
-- **🚀 Hardware Accelerated**: Utilizes Vulkan NCNN to leverage NVIDIA, AMD, and Intel GPUs.
-- **🖼️ Multi-Format Image Support**: Upscale `.jpg`, `.jpeg`, `.png`, `.webp`, `.bmp`, and `.tiff` up to 4x resolution with crystal clarity.
-- **🎬 Video Upscaling**: Frame-by-frame super-resolution for `.mp4`, `.mov`, `.mkv`, `.avi`, and `.webm` video streams (requires FFmpeg).
-- **🧠 Pre-trained Neural Models**:
-  - `realesrgan-x4plus`: Best for realistic photos, portraits, and natural scenes.
-  - `realesrgan-x4plus-anime`: Tuned specifically for illustrations, anime, manga, and digital 2D art.
-  - `realesr-animevideov3`: Ultra-fast model optimized for animated video sequences and smooth temporal coherence.
-- **♻️ Crash Recovery & Resume**: Smart caching logs completed files; restart anytime without repeating completed work.
-- **🧩 Low VRAM Tile Splitting**: Configure tile sizes (`100`–`200`) to process massive 4K/8K images even on low-memory GPUs.
+- 🚀 **Hardware Accelerated**: Leverages Vulkan NCNN to utilize NVIDIA, AMD Radeon, and Intel GPUs without requiring proprietary CUDA installations.
+- 🧠 **Embedded Neural Network Models**:
+  - `realesrgan-x4plus`: 4x super-resolution tuned for realistic photography, portraits, textures, and real-world scenes.
+  - `realesrgan-x4plus-anime`: 4x super-resolution optimized for 2D art, illustrations, anime, manga, and digital graphics.
+  - `realesr-animevideov3`: Ultra-fast multi-scale (2x / 3x / 4x) model optimized for animated videos and smooth temporal coherence.
+- 🖼️ **Multi-Format Image Upscaling**: Batch enhance `.jpg`, `.jpeg`, `.png`, `.webp`, `.bmp`, and `.tiff` up to 4x resolution with high detail recovery.
+- 🎬 **Video Super-Resolution**: Frame-by-frame AI upscaling for `.mp4`, `.mov`, `.mkv`, `.avi`, and `.webm` video streams (automatically uses system FFmpeg).
+- ♻️ **Crash-Resilient Resume**: Automatically caches and logs completed items in `upscaler_resume_log.json`. If processing is paused or interrupted, it picks up right where it left off without reprocessing finished files.
+- 🧩 **Low-VRAM Tile Splitting**: Built-in tiling controls (`100`–`200`) prevent Out-Of-Memory (OOM) errors when upscaling massive 4K/8K images on low-VRAM laptops or GPUs.
+- 💻 **Zero Dependency**: 100% portable. Run directly from a USB drive, Desktop, or Downloads folder.
 
 ---
 
 ## 🖥️ System Requirements
 
-| Component | Minimum | Recommended |
+| Component | Minimum Specification | Recommended |
 | :--- | :--- | :--- |
 | **Operating System** | Windows 10 (64-bit) | Windows 11 (64-bit) |
-| **GPU** | Vulkan 1.1 compatible (NVIDIA / AMD / Intel) | NVIDIA RTX or AMD Radeon RX Series |
-| **RAM** | 8 GB | 16 GB+ |
-| **Disk Space** | 200 MB free space | 1 GB+ (for video frame buffering) |
-| **Dependencies** | None (Standalone binary) | [FFmpeg](https://ffmpeg.org/) (for video processing) |
+| **GPU** | Vulkan 1.1 compatible (NVIDIA, AMD, or Intel) | NVIDIA RTX or AMD Radeon RX Series |
+| **System RAM** | 8 GB | 16 GB+ |
+| **Storage** | 200 MB free space | 2 GB+ (for video frame caching) |
+| **Video Processing** | None (Images only) | [FFmpeg](https://ffmpeg.org/) in PATH (for video upscaling) |
 
 ---
 
-## 🚀 Step-by-Step "How to Use" Guide
+## 🚀 How to Use
 
-### 1. Download & Installation
+### 1. Launching the App
+1. Download [**`HukamUpscaler.exe`**](https://github.com/hellohukam/hukam-ai-upscaler/releases/download/v1.0.0/HukamUpscaler.exe).
+2. Double-click **`HukamUpscaler.exe`**.
+3. *(Optional)* Run `releases/Install-Desktop-Shortcut.cmd` if you want a 1-click shortcut installed on your Desktop.
 
-1. Navigate to the [Releases](https://github.com) section of this repository.
-2. Download `HukamUpscaler.exe`.
-3. *(Optional)* Download the pre-trained `models.zip` archive and extract the `models/` folder into the same directory as `HukamUpscaler.exe`.
-4. Double-click `HukamUpscaler.exe` to start the application.
+### 2. Operating Interface
 
 ```text
-Directory Structure:
-📂 Your-Upscaler-Folder/
-├── 📄 HukamUpscaler.exe
-├── 📂 models/
-│   ├── realesrgan-x4plus.bin
-│   ├── realesrgan-x4plus.param
-│   ├── realesrgan-x4plus-anime.bin
-│   └── realesr-animevideov3-x2.bin (.param)
-└── 📄 realesrgan-ncnn-vulkan.exe (Optional if bundled)
-```
-
----
-
-### 2. Operating the Application
-
-```
 +-------------------------------------------------------------------+
 |  ⚡ Hukam AI Upscaler (Vulkan Real-ESRGAN)                         |
 +-------------------------------------------------------------------+
@@ -78,56 +79,54 @@ Directory Structure:
 +-------------------------------------------------------------------+
 ```
 
-#### Step 1: Select Your Input
-- **Entire Folder (Batch)**: Select a folder containing multiple images or video clips.
-- **Single File**: Select an individual image or video.
-
-#### Step 2: Choose Output Destination
-- Specify a custom destination folder, or leave it blank to automatically output to an `Upscaled_HQ` subfolder inside the source directory.
-
-#### Step 3: Configure Settings
-- **AI Model**: Choose `realesrgan-x4plus` for photos or `realesrgan-x4plus-anime` for anime/graphics.
-- **Tile Size**: Default is `0` (auto). If you encounter `out of memory` or display driver errors on large images, set Tile Size to `100` or `200`.
-- **GPU Device**: Default is `auto` (or `0` for primary GPU, `1` for secondary GPU).
-- **Resume Mode**: Keep checked to automatically skip previously upscaled files if processing is interrupted.
-
-#### Step 4: Run
-- Click **✨ START AI UPSCALING ✨**.
-- Watch real-time execution logs and progress in the console window.
+- **Step 1 — Input**: Select an entire folder for batch processing, or a single image/video file.
+- **Step 2 — Output**: Choose an output directory (defaults to an `Upscaled_HQ` subfolder).
+- **Step 3 — Model**: Select `realesrgan-x4plus` for photos or `realesrgan-x4plus-anime` for artwork.
+- **Step 4 — Tile Size**: Leave as `0` (auto). If processing massive 4K+ images on an integrated or low-VRAM GPU, set to `100` or `200`.
+- **Step 5 — Start**: Click **✨ START AI UPSCALING ✨** and watch real-time progress and logs.
 
 ---
 
-## 🛠️ Developer Setup & Rebuilding
+## 🛠️ Developer Setup & Building from Source
 
-To run or rebuild the project from source:
+If you wish to modify or build the binary yourself:
 
-### Prerequisites
-- Python 3.10+
-- PyInstaller: `pip install pyinstaller`
+### 1. Clone Repository
+```powershell
+git clone https://github.com/hellohukam/hukam-ai-upscaler.git
+cd hukam-ai-upscaler
+```
 
-### Running from Source
+### 2. Install Requirements
+```powershell
+pip install -r requirements.txt
+pip install pyinstaller
+```
+
+### 3. Run Source Script
 ```powershell
 python src/main.py
 ```
 
-### Compiling Standalone Executable (.exe)
+### 4. Build Standalone Executable
 ```powershell
 pyinstaller HukamUpscaler.spec --clean --noconfirm
 ```
-The resulting executable will be generated at `dist/HukamUpscaler.exe`.
+The compiled self-contained executable will be generated at `dist/HukamUpscaler.exe`.
 
 ---
 
-## ⚙️ Model Information
+## ⚙️ Pre-bundled AI Model Specifications
 
-| Model Identifier | Scale | Type | Best Used For |
+| Model Identifier | Native Scale | Domain | Recommended Content |
 | :--- | :--- | :--- | :--- |
-| `realesrgan-x4plus` | 4x | Real World | Photography, textures, renders |
-| `realesrgan-x4plus-anime` | 4x | Anime/2D | Anime art, digital paintings, comics |
-| `realesr-animevideov3` | 2x / 3x / 4x | Video Anime | Video frames, fast rendering |
+| `realesrgan-x4plus` | 4x | Real World | Photography, landscapes, product shots, scans |
+| `realesrgan-x4plus-anime` | 4x | Digital Art | Anime, manga, vector art, digital illustrations |
+| `realesr-animevideov3` | 2x / 3x / 4x | Animated Video | Video animations, rapid frame sequences |
 
 ---
 
 ## 📜 License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](LICENSE).  
+Copyright (c) 2026 [hellohukam](https://github.com/hellohukam).

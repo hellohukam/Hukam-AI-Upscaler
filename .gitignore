@@ -1,4 +1,4 @@
-﻿# Executables and Binaries
+# Executables and Binaries
 *.exe
 *.dll
 *.so
@@ -36,5 +36,11 @@ _frames_*
 *.tmp*
 .DS_Store
 Thumbs.db
-releases/
 
+# Releases: unignore releases directory and standalone executable
+!releases/
+releases/*
+!releases/HukamUpscaler.exe
+!releases/README.md
+!releases/*.cmd
+!releases/*.bat
